@@ -8,7 +8,7 @@ Speider etter mikrotjenester som ikke oppfører seg :telescope:.
 
 - Sender ut ping-meldinger og reagerer på pong-meldinger fra apper.
 - Lytter på `application_up`- og `application_down`-meldinger og holder oversikt over tilstand på appene
-- Sender melding `app_status`, som plukkes opp av [spammer](https://github.com/navikt/helse-spammer)
+- Sender melding `app_status`, som plukkes opp av [spammer](https://github.com/navikt/sp-spammer)
 
 ## Driftsrutiner
 
