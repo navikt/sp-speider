@@ -1,8 +1,8 @@
 [versions]
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.1315"
 
 [libraries]
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }

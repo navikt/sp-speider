@@ -1,6 +1,6 @@
-# Speider
+# Speider [![Actions Status](https://github.com/navikt/sp-speider/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/sp-speider/actions)
 
-![Bygg og deploy](https://github.com/navikt/helse-speider/workflows/Bygg%20og%20deploy/badge.svg)
+Imaget heter `sp-speider` som repoet, men Nais-applikasjonen heter av historiske grunner `speider` og ikke `sp-speider`.
 
 ## Beskrivelse
 
