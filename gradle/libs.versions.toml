@@ -1,5 +1,5 @@
 [versions]
-sykepengerGradlePlugins = "20261213.1315"
+sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
