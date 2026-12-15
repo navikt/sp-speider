@@ -2,7 +2,7 @@
 sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
-rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
+rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026120808331796715208"
 
 [plugins]
 sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }
